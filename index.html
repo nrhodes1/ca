@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Project brain prototype</title>
+<meta name="claude:search" content="A construction administration prototype for architects. Drawings, specifications, RFIs, ASIs, submittals and field notes of a made-up library project are linked to each other. Open a detail to see its spec paragraphs and RFIs, or write a field note and see related items as you type.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Browse</button>
+  <a href="#overview" id="home">Project brain</a>
+  <div id="searchbox"><input id="search" type="search" placeholder="Search sheets, specs, RFIs" aria-label="Search the project" autocomplete="off"><div id="results" hidden></div></div>
+  <a href="#new-field-note" class="btn primary">New field note</a>
+</header>
+<div id="shell">
+  <nav id="nav" aria-label="Project documents"></nav>
+  <main id="main" tabindex="-1"></main>
+  <aside id="side" aria-label="Related items"></aside>
+</div>
+<button id="sidebtn" hidden></button>
+<div id="pop" hidden></div>
+<div id="toast" role="status" hidden></div>
+<script src="js/data.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/sheets.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
